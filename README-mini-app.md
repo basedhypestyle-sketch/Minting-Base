@@ -1,0 +1,1 @@
+# Mint Mini App for Farcaster Punks on Base\n\nFollow steps in README to run frontend, server, and admin script.
